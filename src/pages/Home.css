@@ -1,0 +1,10 @@
+.home {
+    padding: 30px;
+}
+
+.hotel-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
